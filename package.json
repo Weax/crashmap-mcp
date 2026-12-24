@@ -1,0 +1,45 @@
+{
+  "name": "crashmap-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The MCP server and AI assistant core of ivykiuzemelapis.lt, Lithuania's road crash map: tools, query language, agent loop, model adapters, grounding check and evals, with a demo on invented data.",
+  "homepage": "https://ivykiuzemelapis.lt/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Weax/crashmap-mcp.git"
+  },
+  "author": "Weax (https://weax.lt)",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "demo": "tsx demo/start.ts",
+    "ask": "tsx demo/ask.ts",
+    "evals": "tsx demo/evals.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && prettier --check ."
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "@aws/bedrock-token-generator": "^1.1.0",
+    "@modelcontextprotocol/server": "~2.6.0",
+    "openai": "^7.74.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.23.16",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}
